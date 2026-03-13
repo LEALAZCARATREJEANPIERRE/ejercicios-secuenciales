@@ -1,0 +1,7 @@
+// crear un programa que te salude al ingresar tu nombre
+PROCESO 
+ESCRIBIR " programa que ta va saludar "
+ESCRIBIR " digite su nombre "
+LEER nombre
+ESCRIBIR " hola cesar ", nombre, " jueguemos futbol "
+FINPROCESO
